@@ -1,0 +1,8 @@
+<div class="banner">
+	<h1>Angular Sequence Diagram Viewer</h1>
+	<p class="subtitle">Visualize trace and span relationships interactively</p>
+</div>
+<app-trace-id-input (traceIdSubmitted)="onTraceIdSubmitted($event)"></app-trace-id-input>
+<app-sequence-diagram [spans]="spans"></app-sequence-diagram>
+<span *ngIf="spans?.length === 0">No output available.</span>
+<router-outlet />
